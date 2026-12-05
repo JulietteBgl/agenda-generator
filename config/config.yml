@@ -5,6 +5,7 @@ sites:
     nb_radiologists: 1
     available_weekdays:
     - 0
+    - 1
     - 3
     - 4
     pair_same_day: false
@@ -103,4 +104,25 @@ sites:
     - 4
     pair_same_day: false
     display_name: ROUSSEL - ANDRY
+  majorelle_rj:
+    name: Imalo-RJ
+    advanced_split: true
+    nb_radiologists: 1
+    available_weekdays:
+    - 0
+    - 1
+    - 2
+    - 3
+    - 4
+    pair_same_day: false
+    display_name: JACQUET
+  majorelle_ld:
+    name: Imalo-LD
+    advanced_split: true
+    nb_radiologists: 1
+    available_weekdays:
+    - 2
+    - 3
+    pair_same_day: false
+    display_name: DEBELLE
 nb_vacations: 2
