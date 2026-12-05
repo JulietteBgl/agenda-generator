@@ -50,7 +50,7 @@ sites:
     - 4
     pair_same_day: false
   stdizier:
-    name: St Dizier
+    name: '-'
     advanced_split: false
     nb_radiologists: 2
     pair_same_day: false
