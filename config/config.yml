@@ -60,6 +60,7 @@ sites:
     - 2
     - 3
     - 4
+    display_name: '-'
   jung:
     name: Jung
     advanced_split: false
